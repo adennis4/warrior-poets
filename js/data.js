@@ -10731,7 +10731,8 @@ const LEAGUE_DATA = {
           "8": 85.96,
           "9": 83.24,
           "10": 87.42,
-          "11": 84.26
+          "11": 84.26,
+          "12": 77.6
         },
         "Yonk": {
           "1": 107.7,
@@ -10744,7 +10745,8 @@ const LEAGUE_DATA = {
           "8": 56.96,
           "9": 79.58,
           "10": 115.66,
-          "11": 91.5
+          "11": 91.5,
+          "12": 68.72
         },
         "JB": {
           "1": 85.4,
@@ -10757,7 +10759,8 @@ const LEAGUE_DATA = {
           "8": 86.78,
           "9": 83.12,
           "10": 62.16,
-          "11": 73.52
+          "11": 73.52,
+          "12": 50.52
         },
         "Rizzo": {
           "1": 76.24,
@@ -10770,7 +10773,8 @@ const LEAGUE_DATA = {
           "8": 93.52,
           "9": 105.3,
           "10": 97.82,
-          "11": 85.06
+          "11": 85.06,
+          "12": 91.02
         },
         "Ben": {
           "1": 117.82,
@@ -10783,7 +10787,8 @@ const LEAGUE_DATA = {
           "8": 98.92,
           "9": 75.98,
           "10": 53.22,
-          "11": 106.6
+          "11": 106.6,
+          "12": 110.84
         },
         "Dues": {
           "1": 50.46,
@@ -10796,7 +10801,8 @@ const LEAGUE_DATA = {
           "8": 130.18,
           "9": 87.64,
           "10": 99.16,
-          "11": 107.1
+          "11": 107.1,
+          "12": 103.64
         },
         "Farber": {
           "1": 85.56,
@@ -10809,7 +10815,8 @@ const LEAGUE_DATA = {
           "8": 120.96,
           "9": 82.26,
           "10": 91.24,
-          "11": 62.26
+          "11": 62.26,
+          "12": 86.04
         },
         "Rick": {
           "1": 96.76,
@@ -10822,7 +10829,8 @@ const LEAGUE_DATA = {
           "8": 66.78,
           "9": 69.06,
           "10": 86.66,
-          "11": 102.26
+          "11": 102.26,
+          "12": 81.3
         },
         "Stern": {
           "1": 102.0,
@@ -10835,7 +10843,8 @@ const LEAGUE_DATA = {
           "8": 85.2,
           "9": 61.4,
           "10": 105.42,
-          "11": 67.3
+          "11": 67.3,
+          "12": 96.74
         },
         "Lloyd": {
           "1": 101.16,
@@ -10848,7 +10857,8 @@ const LEAGUE_DATA = {
           "8": 75.24,
           "9": 110.18,
           "10": 131.32,
-          "11": 93.36
+          "11": 93.36,
+          "12": 83.06
         },
         "Jett": {
           "1": 111.5,
@@ -10861,7 +10871,8 @@ const LEAGUE_DATA = {
           "8": 114.5,
           "9": 91.78,
           "10": 148.28,
-          "11": 51.94
+          "11": 51.94,
+          "12": 82.12
         },
         "Pinkston": {
           "1": 86.0,
@@ -10874,7 +10885,8 @@ const LEAGUE_DATA = {
           "8": 78.68,
           "9": 56.24,
           "10": 94.78,
-          "11": 78.1
+          "11": 78.1,
+          "12": 123.04
         },
         "Andrew": {
           "1": 86.96,
@@ -10887,7 +10899,8 @@ const LEAGUE_DATA = {
           "8": 105.1,
           "9": 85.2,
           "10": 59.58,
-          "11": 59.58
+          "11": 59.58,
+          "12": 90.02
         },
         "Rich": {
           "1": 114.56,
@@ -10900,7 +10913,8 @@ const LEAGUE_DATA = {
           "8": 65.08,
           "9": 81.46,
           "10": 104.74,
-          "11": 85.24
+          "11": 85.24,
+          "12": 91.9
         }
       },
       "weeklySidebets": {
@@ -10915,7 +10929,8 @@ const LEAGUE_DATA = {
           "8": -5,
           "9": 15,
           "10": -25,
-          "11": -5
+          "11": -5,
+          "12": -45
         },
         "Ben": {
           "1": 55,
@@ -10928,7 +10943,8 @@ const LEAGUE_DATA = {
           "8": 25,
           "9": -35,
           "10": -65,
-          "11": 55
+          "11": 55,
+          "12": 55
         },
         "Rich": {
           "1": 45,
@@ -10941,7 +10957,8 @@ const LEAGUE_DATA = {
           "8": -55,
           "9": -15,
           "10": 25,
-          "11": 15
+          "11": 15,
+          "12": 25
         },
         "Jett": {
           "1": 35,
@@ -10954,7 +10971,8 @@ const LEAGUE_DATA = {
           "8": 45,
           "9": 45,
           "10": 65,
-          "11": -65
+          "11": -65,
+          "12": -25
         },
         "Yonk": {
           "1": 25,
@@ -10967,7 +10985,8 @@ const LEAGUE_DATA = {
           "8": -65,
           "9": -25,
           "10": 45,
-          "11": 25
+          "11": 25,
+          "12": -55
         },
         "Stern": {
           "1": 15,
@@ -10980,7 +10999,8 @@ const LEAGUE_DATA = {
           "8": -15,
           "9": -55,
           "10": 35,
-          "11": -35
+          "11": -35,
+          "12": 35
         },
         "Lloyd": {
           "1": 5,
@@ -10993,7 +11013,8 @@ const LEAGUE_DATA = {
           "8": -35,
           "9": 65,
           "10": 55,
-          "11": 35
+          "11": 35,
+          "12": -15
         },
         "Rick": {
           "1": -5,
@@ -11006,7 +11027,8 @@ const LEAGUE_DATA = {
           "8": -45,
           "9": -45,
           "10": -35,
-          "11": 45
+          "11": 45,
+          "12": -35
         },
         "Andrew": {
           "1": -15,
@@ -11019,7 +11041,8 @@ const LEAGUE_DATA = {
           "8": 35,
           "9": 25,
           "10": -55,
-          "11": -55
+          "11": -55,
+          "12": 5
         },
         "Pinkston": {
           "1": -25,
@@ -11032,7 +11055,8 @@ const LEAGUE_DATA = {
           "8": -25,
           "9": -65,
           "10": -5,
-          "11": -15
+          "11": -15,
+          "12": 65
         },
         "Farber": {
           "1": -35,
@@ -11045,7 +11069,8 @@ const LEAGUE_DATA = {
           "8": 55,
           "9": -5,
           "10": -15,
-          "11": -45
+          "11": -45,
+          "12": -5
         },
         "JB": {
           "1": -45,
@@ -11058,7 +11083,8 @@ const LEAGUE_DATA = {
           "8": 5,
           "9": 5,
           "10": -45,
-          "11": -25
+          "11": -25,
+          "12": -65
         },
         "Rizzo": {
           "1": -55,
@@ -11071,7 +11097,8 @@ const LEAGUE_DATA = {
           "8": 15,
           "9": 55,
           "10": 5,
-          "11": 5
+          "11": 5,
+          "12": 15
         },
         "Dues": {
           "1": -65,
@@ -11084,150 +11111,151 @@ const LEAGUE_DATA = {
           "8": 65,
           "9": 35,
           "10": 15,
-          "11": 65
+          "11": 65,
+          "12": 45
         }
       },
       "standings": {
         "CP": {
-          "totalPoints": 1087.74,
+          "totalPoints": 1165.34,
           "pointsRank": 1,
           "yearEndStanding": null
         },
         "Yonk": {
-          "totalPoints": 930.52,
-          "pointsRank": 11,
+          "totalPoints": 999.24,
+          "pointsRank": 12,
           "yearEndStanding": null
         },
         "Farber": {
-          "totalPoints": 1035.9,
+          "totalPoints": 1121.94,
           "pointsRank": 6,
           "yearEndStanding": null
         },
         "Rick": {
-          "totalPoints": 985.44,
+          "totalPoints": 1066.74,
           "pointsRank": 8,
           "yearEndStanding": null
         },
         "JB": {
-          "totalPoints": 875.66,
+          "totalPoints": 926.18,
           "pointsRank": 14,
           "yearEndStanding": null
         },
         "Rizzo": {
-          "totalPoints": 1071.3,
+          "totalPoints": 1162.32,
           "pointsRank": 2,
           "yearEndStanding": null
         },
         "Ben": {
-          "totalPoints": 1042.86,
-          "pointsRank": 5,
+          "totalPoints": 1153.7,
+          "pointsRank": 3,
           "yearEndStanding": null
         },
         "Dues": {
-          "totalPoints": 985.68,
+          "totalPoints": 1089.32,
           "pointsRank": 7,
           "yearEndStanding": null
         },
         "Rich": {
-          "totalPoints": 960.82,
+          "totalPoints": 1052.72,
           "pointsRank": 10,
           "yearEndStanding": null
         },
         "Stern": {
-          "totalPoints": 1044.86,
+          "totalPoints": 1141.6,
           "pointsRank": 4,
           "yearEndStanding": null
         },
         "Andrew": {
-          "totalPoints": 896.32,
+          "totalPoints": 986.34,
           "pointsRank": 13,
           "yearEndStanding": null
         },
         "Pinkston": {
-          "totalPoints": 901.46,
-          "pointsRank": 12,
+          "totalPoints": 1024.5,
+          "pointsRank": 11,
           "yearEndStanding": null
         },
         "Lloyd": {
-          "totalPoints": 1051.96,
-          "pointsRank": 3,
+          "totalPoints": 1135.02,
+          "pointsRank": 5,
           "yearEndStanding": null
         },
         "Jett": {
-          "totalPoints": 976.18,
+          "totalPoints": 1058.3,
           "pointsRank": 9,
           "yearEndStanding": null
         }
       },
       "sidebetStandings": {
         "CP": {
-          "total": 115,
-          "rank": 4,
-          "lowManCount": 0
-        },
-        "Yonk": {
-          "total": -115,
-          "rank": 11,
-          "lowManCount": 2
-        },
-        "Farber": {
-          "total": 65,
+          "total": 70,
           "rank": 6,
           "lowManCount": 0
         },
+        "Yonk": {
+          "total": -170,
+          "rank": 13,
+          "lowManCount": 2
+        },
+        "Farber": {
+          "total": 60,
+          "rank": 7,
+          "lowManCount": 0
+        },
         "Rick": {
-          "total": -35,
-          "rank": 9,
+          "total": -70,
+          "rank": 10,
           "lowManCount": 0
         },
         "JB": {
-          "total": -215,
-          "rank": 13,
-          "lowManCount": 0
+          "total": -280,
+          "rank": 14,
+          "lowManCount": 1
         },
         "Rizzo": {
-          "total": 165,
-          "rank": 1,
+          "total": 180,
+          "rank": 2,
           "lowManCount": 0
         },
         "Ben": {
-          "total": 155,
-          "rank": 2,
+          "total": 210,
+          "rank": 1,
           "lowManCount": 1
         },
         "Dues": {
-          "total": 35,
-          "rank": 7,
+          "total": 80,
+          "rank": 5,
           "lowManCount": 1
         },
         "Rich": {
-          "total": -25,
+          "total": 0,
           "rank": 8,
           "lowManCount": 2
         },
         "Stern": {
-          "total": 105,
-          "rank": 5,
+          "total": 140,
+          "rank": 3,
           "lowManCount": 0
         },
         "Andrew": {
-          "total": -155,
+          "total": -150,
           "rank": 12,
           "lowManCount": 2
         },
         "Pinkston": {
-          "total": -215,
-          "rank": 14,
+          "total": -150,
+          "rank": 11,
           "lowManCount": 1
         },
         "Lloyd": {
-          "total": 155,
-          "rank": 3,
+          "total": 140,
+          "rank": 4,
           "lowManCount": 1
         },
         "Jett": {
-          "total": -35,
-          "rank": 10,
+          "total": -60,
+          "rank": 9,
           "lowManCount": 1
         }
       }
