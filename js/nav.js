@@ -204,6 +204,28 @@ function getTrophySvg(count = 1) {
   return `<span class="trophy" title="${count} Championship${count > 1 ? 's' : ''}">${icons.trophy}${count > 1 ? `<span class="trophy-count">x${count}</span>` : ''}</span>`;
 }
 
+// GoatCounter analytics (https://www.goatcounter.com), cookie-free pageview counting.
+// Register a site at goatcounter.com, then replace the placeholder with your site code
+// (the "CODE" in https://CODE.goatcounter.com). While it is unchanged, nothing is loaded or sent.
+const GOATCOUNTER_CODE = 'wpff';
+
+function loadAnalytics(code = GOATCOUNTER_CODE) {
+  if (!code || code === 'YOUR_SITE_CODE') return;
+
+  // wagers.html is reopened as /wagers.html?login=success&token=<session token> after Yahoo login.
+  // GoatCounter always sends location.search, and the page only strips it after load, so skip
+  // counting on that one load rather than risk sending the token.
+  if (/[?&](token|code)=/.test(window.location.search)) return;
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = '//gc.zgo.at/count.js';
+  script.dataset.goatcounter = `https://${code}.goatcounter.com/count`;
+  document.head.appendChild(script);
+}
+
+loadAnalytics();
+
 // Initialize page
 function initPage(pageName) {
   // Insert sidebar
@@ -298,6 +320,7 @@ function computeRankMovement(weeklyValues, currentWeek) {
 // Export functions for use in other modules
 window.WP = {
   initPage,
+  loadAnalytics,
   formatNumber,
   formatDelta,
   formatRank,
