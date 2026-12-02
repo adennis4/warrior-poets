@@ -2,6 +2,7 @@ services:
   - type: web
     name: warrior-poets-api
     runtime: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn wagers_server:app
     envVars:
